@@ -1,0 +1,24 @@
+{
+  "name": "netscape-weather-app",
+  "version": "1.0.0",
+  "description": "Weather app using Netscape's free weather service",
+  "type": "module",
+  "scripts": {
+    "cli": "bun run index.js",
+    "server": "bun run server.js",
+    "test": "bun test",
+    "test:scraper": "bun run test-scraper.js",
+    "test:parser": "bun run test-parser.js",
+    "test:cache": "bun run test-cache.js",
+    "test:integration": "bun run test-integration.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ollama": "^0.5.0",
+    "enquirer": "^2.4.0",
+    "yoctocolors": "^2.0.0",
+    "cheerio": "^1.0.0-rc.12"
+  },
+  "devDependencies": {}
+}
+

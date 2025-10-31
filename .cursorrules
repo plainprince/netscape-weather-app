@@ -1,0 +1,45 @@
+# Netscape Weather App - Cursor Rules
+
+## Project Context
+This is a weather application that scrapes free weather data from Netscape's weather service.
+
+## Tech Stack
+- Runtime: Bun (not Node.js)
+- Web Server: Express.js (WITHOUT helmet)
+- AI: Ollama with llama3.2:1b model
+- CLI: Enquirer for interactive prompts
+- Frontend: Vanilla JS with Leaflet map and Canvas particles
+- All files: JavaScript (not TypeScript)
+
+## Code Style
+- Use minimal emojis (not in code, filenames, comments, or logs)
+- Use `import`/`export` (ES modules)
+- Prefer descriptive variable names
+- Include JSDoc comments for functions
+
+## Key Components
+- `src/scraper.js` - Web scraping logic
+- `src/parser.js` - Ollama AI parsing
+- `src/cache.js` - File-based caching (1-hour TTL)
+- `index.js` - CLI interface
+- `server.js` - Web server
+- `src/public/` - Frontend files
+
+## Testing
+- All test files use plain assertions with console output
+- Test files: test-*.js
+- Run tests with: `bun run test:*`
+
+## Important Notes
+- Do NOT use Helmet middleware (per user preference)
+- Use Bun for all commands (not npm/node)
+- Ollama must be running for AI parsing
+- Cache expires after 1 hour
+- Weather data source: https://isp.netscape.com/weather/
+
+## When Adding Features
+1. Follow existing patterns in src/ library
+2. Add tests if modifying core functionality
+3. Update README.md with new features
+4. Keep minimal dependencies
+

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netscape Weather Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map"></div>
+  <canvas id="particles"></canvas>
+  
+  <div id="controls">
+    <div class="control-group">
+      <label>Display Mode:</label>
+      <button id="btn-temp" class="active">Temperature</button>
+      <button id="btn-felt">Felt Temp</button>
+      <button id="btn-humidity">Humidity</button>
+      <button id="btn-wind">Wind</button>
+      <button id="btn-clouds">Clouds</button>
+    </div>
+    
+    <div class="info">
+      <div id="location-info">Zoom in to see weather data</div>
+    </div>
+  </div>
+  
+  <div id="search-container">
+    <input type="text" id="search-input" placeholder="Search location...">
+    <div id="search-results"></div>
+  </div>
+  
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
